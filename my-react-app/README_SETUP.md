@@ -7,7 +7,7 @@
 - MongoDB (local or Atlas)
 - OpenAI API key
 
-### Environment Variables
+### Environment Variables.
 
 Create `.env` file in the root directory:
 ```

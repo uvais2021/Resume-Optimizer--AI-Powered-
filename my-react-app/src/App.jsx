@@ -100,7 +100,7 @@ function App() {
 
     return suggestions
   }
-
+// 
   return (
     <>
       {/* Navigation */}
