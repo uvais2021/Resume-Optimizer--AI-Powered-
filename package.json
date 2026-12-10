@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "add": "^2.0.9",
+    "git": "^0.1.5",
+    "package-lock.json": "^1.0.0",
+    "package.json": "^2.0.1"
+  }
+}
